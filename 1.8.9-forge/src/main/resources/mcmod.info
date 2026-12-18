@@ -1,0 +1,17 @@
+[
+{
+  "modid": "spinningkillaura",
+  "name": "Spinning Killaura",
+  "description": "Elegant 360-degree spinning killaura. v3.0 - Test environment tools & HUD.",
+  "version": "3.0.0",
+  "mcversion": "1.8.9",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Zimberkik"],
+  "logoFile": "killaura360.png",
+  "credits": "",
+  "screenshots": [],
+  "parent": "",
+  "guiFactory": ""
+}
+]
